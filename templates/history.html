@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Tarixçə — AI Face Finder{% endblock %}
+{% block page %}history{% endblock %}
+{% block content %}
+<h2 class="mb-3">Axtarış tarixçəsi</h2>
+<p class="text-secondary small">Yalnız axtarışın tarixi və nəticə sayı saxlanır, yüklədiyin axtarış şəkli saxlanmır.</p>
+<div id="msg"></div>
+<div class="table-responsive">
+  <table class="table align-middle" id="history-table">
+    <thead><tr><th>Tarix</th><th>Üz tapıldı</th><th>Nəticə sayı</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</div>
+{% endblock %}
